@@ -1,0 +1,7 @@
+requests==2.32.2
+pytest==8.3.3
+pytest-html==4.1.1
+python-dotenv==1.0.1
+selenium==4.16.0
+webdriver-manager==4.0.0
+undetected-chromedriver==3.5.5

@@ -1,0 +1,62 @@
+2026-05-11 11:15:37,181 - utils.loggers - [INFO] - Starting valid login test
+2026-05-11 12:10:25,561 - utils.loggers - [INFO] - Performing login
+2026-05-11 12:28:43,717 - utils.loggers - [INFO] - Performing login
+2026-05-11 12:29:16,273 - utils.loggers - [INFO] - Performing login
+2026-05-11 12:30:14,356 - utils.loggers - [INFO] - Performing login
+2026-05-11 12:30:55,109 - utils.loggers - [INFO] - Performing login
+2026-05-11 12:31:54,655 - utils.loggers - [INFO] - Performing login
+2026-05-11 12:32:50,073 - utils.loggers - [INFO] - Performing login
+2026-05-11 12:35:24,307 - utils.loggers - [INFO] - Performing login
+2026-05-11 12:39:42,664 - utils.loggers - [INFO] - Performing login
+2026-05-11 12:41:49,025 - utils.loggers - [INFO] - Performing login
+2026-05-11 12:45:21,290 - utils.loggers - [INFO] - Performing login
+2026-05-11 12:46:03,810 - utils.loggers - [INFO] - Performing login
+2026-05-11 12:48:09,933 - utils.loggers - [INFO] - Performing login
+2026-05-11 12:49:35,288 - utils.loggers - [INFO] - Performing login
+2026-05-11 12:50:53,249 - utils.loggers - [INFO] - Performing login
+2026-05-11 12:51:54,583 - utils.loggers - [INFO] - Performing login
+2026-05-11 12:52:30,861 - utils.loggers - [INFO] - Performing login
+2026-05-11 12:52:51,183 - utils.loggers - [INFO] - Performing login
+2026-05-11 12:55:13,083 - utils.loggers - [INFO] - Performing login
+2026-05-11 12:57:34,884 - utils.loggers - [INFO] - Performing login
+2026-05-11 13:04:11,309 - utils.loggers - [INFO] - Performing login
+2026-05-11 13:04:40,113 - utils.loggers - [INFO] - Performing login
+2026-05-11 13:06:36,523 - utils.loggers - [INFO] - Performing login
+2026-05-11 13:11:21,430 - utils.loggers - [INFO] - Performing login
+2026-05-12 23:35:53,726 - utils.loggers - [INFO] - Performing login
+2026-05-13 11:00:08,709 - utils.loggers - [INFO] - Performing login
+2026-05-13 11:01:41,988 - utils.loggers - [INFO] - Performing login
+2026-05-13 11:02:02,692 - utils.loggers - [INFO] - Performing flight search
+2026-05-13 11:03:36,772 - utils.loggers - [INFO] - Performing login
+2026-05-13 11:04:01,811 - utils.loggers - [INFO] - Performing flight search
+2026-05-14 10:21:11,769 - utils.loggers - [INFO] - Performing login
+2026-05-14 10:21:38,394 - utils.loggers - [INFO] - Performing flight search
+2026-05-14 10:27:07,438 - utils.loggers - [INFO] - Performing login
+2026-05-14 10:27:21,799 - utils.loggers - [INFO] - Performing flight search
+2026-05-14 10:29:54,329 - utils.loggers - [INFO] - Performing login
+2026-05-14 10:30:08,342 - utils.loggers - [INFO] - Performing flight search
+2026-05-14 10:33:33,157 - utils.loggers - [INFO] - Performing login
+2026-05-14 10:33:47,688 - utils.loggers - [INFO] - Login successful
+2026-05-14 10:33:47,733 - utils.loggers - [INFO] - Performing flight search
+2026-05-21 00:37:49,850 - utils.loggers - [INFO] - Performing login
+2026-05-21 00:37:58,738 - utils.loggers - [INFO] - Performing flight search
+2026-05-21 11:29:45,624 - utils.loggers - [INFO] - Performing login
+2026-05-21 11:29:54,397 - utils.loggers - [INFO] - Performing flight search
+2026-05-21 11:30:56,611 - utils.loggers - [INFO] - Performing login
+2026-05-21 11:31:13,786 - utils.loggers - [INFO] - Login successful
+2026-05-21 11:31:13,790 - utils.loggers - [INFO] - Performing flight search
+2026-05-23 10:15:52,028 - utils.loggers - [INFO] - Performing login
+2026-05-23 10:16:06,620 - utils.loggers - [INFO] - Login successful
+2026-05-23 10:16:06,626 - utils.loggers - [INFO] - Performing flight search
+2026-05-23 10:23:31,188 - utils.loggers - [INFO] - Performing login
+2026-05-23 10:23:44,937 - utils.loggers - [INFO] - Login successful
+2026-05-23 10:23:44,993 - utils.loggers - [INFO] - Performing flight search
+2026-05-23 10:24:12,537 - utils.loggers - [INFO] - Performing login
+2026-05-23 10:24:26,766 - utils.loggers - [INFO] - Login successful
+2026-05-23 10:24:26,816 - utils.loggers - [INFO] - Performing flight search
+2026-05-23 10:25:15,247 - utils.loggers - [INFO] - Performing login
+2026-05-23 10:25:29,299 - utils.loggers - [INFO] - Login successful
+2026-05-23 10:25:29,313 - utils.loggers - [INFO] - Performing flight search
+2026-05-23 10:27:37,463 - utils.loggers - [INFO] - Performing login
+2026-05-23 10:27:51,601 - utils.loggers - [INFO] - Login successful
+2026-05-23 10:27:51,610 - utils.loggers - [INFO] - Performing flight search
